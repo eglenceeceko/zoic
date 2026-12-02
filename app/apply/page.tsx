@@ -6,6 +6,7 @@ export default function Basvuru() {
   //
   const bireyselFormUrl = "https://forms.gle/pvs1ChU6Xz4AL8BPA";
   const delegasyonFormUrl = "https://forms.gle/m1G7bfmArwg5s9Wg9";
+  const chairBoardFormUrl = "https://forms.gle/CcFE2Ffqkx1wocgZ7";
 
   return (
     <main style={{ margin: 0, padding: 0, boxSizing: 'border-box', backgroundColor: '#0c233c', color: '#fff', minHeight: '100vh', overflowX: 'hidden' }}>
@@ -212,6 +213,62 @@ export default function Basvuru() {
           </a>
         </motion.div>
 
+        {/* Chair Board Başvuru Kartı */}
+        <motion.div 
+          whileHover={{ y: -8 }}
+          transition={{ duration: 0.3 }}
+          style={{ 
+            backgroundColor: 'rgba(18, 48, 80, 0.4)', 
+            border: '2px solid rgba(212, 175, 55, 0.4)', 
+            borderRadius: '12px', 
+            padding: '45px', 
+            textAlign: 'center',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            boxShadow: '0 10px 30px rgba(0,0,0,0.2)'
+          }}
+        >
+          <div>
+            <div style={{ width: '80px', height: '80px', margin: '0 auto 25px auto', border: '2px solid rgba(212, 175, 55, 0.4)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(212, 175, 55, 0.05)' }}>
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#d4af37" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 17l-6.5 4L7.5 13.5 2 9h7z"></path>
+              </svg>
+            </div>
+
+            <h2 style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#fff', marginBottom: '15px' }}>Chair Board Application</h2>
+            <p style={{ color: '#b0b0b0', fontSize: '1.05rem', lineHeight: '1.6', marginBottom: '35px' }}>
+              Applicants who wish to join the Chair Board and contribute to the academic and organizational management of Zimoic.
+            </p>
+          </div>
+
+          <a href={chairBoardFormUrl} target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
+            <motion.button 
+              whileHover={{ scale: 1.03, backgroundColor: '#d4af37', color: '#0c233c' }}
+              whileTap={{ scale: 0.97 }}
+              style={{ 
+                width: '100%',
+                backgroundColor: 'transparent', 
+                border: '2px solid #d4af37', 
+                color: '#d4af37', 
+                padding: '14px 25px', 
+                borderRadius: '6px', 
+                fontWeight: 'bold', 
+                fontSize: '1rem',
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '10px',
+                transition: 'all 0.2s'
+              }}
+            >
+              <span>Apply</span>
+              <span>→</span>
+            </motion.button>
+          </a>
+        </motion.div>
+
       </section>
 
       {/* Footer */}
@@ -235,10 +292,10 @@ export default function Basvuru() {
             <h4 style={{ fontSize: '1.1rem', color: '#fff', marginBottom: '20px', fontWeight: 'bold' }}>Quick Communication</h4>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
               {[
-            { name: 'About Us', href: '/about' },
-            { name: 'Our Team', href: '/team' },
-            { name: 'Committees', href: '/committee' },
-            { name: 'Communication', href: '/communication' }
+                { name: 'About Us', href: '/about' },
+                { name: 'Our Team', href: '/team' },
+                { name: 'Committees', href: '/committee' },
+                { name: 'Communication', href: '/communication' }
               ].map((link) => (
                 <li key={link.name}>
                   <Link 
