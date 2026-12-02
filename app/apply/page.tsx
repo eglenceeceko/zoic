@@ -4,8 +4,8 @@ import { motion } from 'framer-motion';
 
 export default function Basvuru() {
   //
-  const bireyselFormUrl = "https://formlinki.com";
-  const delegasyonFormUrl = "https://formlinki.com";
+  const bireyselFormUrl = "https://forms.gle/pvs1ChU6Xz4AL8BPA";
+  const delegasyonFormUrl = "https://forms.gle/m1G7bfmArwg5s9Wg9";
 
   return (
     <main style={{ margin: 0, padding: 0, boxSizing: 'border-box', backgroundColor: '#0c233c', color: '#fff', minHeight: '100vh', overflowX: 'hidden' }}>
@@ -279,7 +279,7 @@ export default function Basvuru() {
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.95rem' }}>
             <span style={{ color: '#00bfff', fontWeight: '600' }}>Built by</span>
             <a href="https://instagram.com/ccenkyaman" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
-              <span style={{ color: '#ffcc00', fontWeight: '600' }}>ccenkyaman</span>
+              <span style={{ color: '#ffcc00', fontWeight: '600' }}>ccenkyaman(Website development only. The developer is not affiliated with the organization, management, or operation of ZIMOIC'26.)</span>
             </a>
           </div>
         </div>

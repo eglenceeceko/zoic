@@ -1171,7 +1171,7 @@ export default function Hakkimizda() {
                 fontWeight: '600',
               }}
             >
-              @ccenkyaman
+              ccenkyaman(Website development only. The developer is not affiliated with the organization, management, or operation of ZIMOIC'26.)
             </a>
           </div>
         </div>

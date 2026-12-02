@@ -252,7 +252,7 @@ An intellectual MUN platform centered on critical debate, diplomatic thinking, a
           <div>© 2027 Zimoic – All rights reserved.</div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.95rem' }}>
             <span style={{ color: '#00bfff', fontWeight: '600' }}>Built by</span>
-            <a href="https://instagram.com/ccenkyaman" target="_blank" rel="noopener noreferrer" style={{ color: '#ffcc00', fontWeight: '600', textDecoration: 'none' }}>ccenkyaman</a>
+            <a href="https://instagram.com/ccenkyaman" target="_blank" rel="noopener noreferrer" style={{ color: '#ffcc00', fontWeight: '600', textDecoration: 'none' }}>ccenkyaman(Website development only. The developer is not affiliated with the organization, management, or operation of ZIMOIC'26.)</a>
           </div>
         </div>
       </footer>
