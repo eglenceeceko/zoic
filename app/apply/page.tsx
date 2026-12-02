@@ -59,7 +59,7 @@ export default function Basvuru() {
           ))}
         </ul>
 
-        <Link href="/basvuru" style={{ textDecoration: 'none' }}>
+        <Link href="/apply" style={{ textDecoration: 'none' }}>
           <motion.button 
             whileHover={{ scale: 1.05, backgroundColor: '#d4af37', color: '#0c233c' }}
             whileTap={{ scale: 0.95 }}
