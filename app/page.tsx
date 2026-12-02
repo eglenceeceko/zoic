@@ -83,7 +83,7 @@ export default function Home() {
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
           <div className="desktop-btn">
-            <Link href="/app" style={{ textDecoration: 'none' }}>
+            <Link href="/apply" style={{ textDecoration: 'none' }}>
               <motion.button 
                 whileHover={{ scale: 1.05, backgroundColor: '#d4af37', color: '#0c233c' }}
                 whileTap={{ scale: 0.95 }}
@@ -97,7 +97,7 @@ export default function Home() {
                   borderRadius: '4px'
                 }}
               >
-                App
+                Apply
               </motion.button>
             </Link>
           </div>
@@ -156,7 +156,7 @@ export default function Home() {
               <li style={{ marginTop: '10px' }} onClick={() => setMenuOpen(false)}>
                 <Link href="/basvuru" style={{ textDecoration: 'none' }}>
                   <button style={{ backgroundColor: '#d4af37', border: 'none', color: '#0c233c', padding: '10px 30px', fontWeight: 'bold', borderRadius: '4px', cursor: 'pointer' }}>
-                    App
+                    Apply
                   </button>
                 </Link>
               </li>
@@ -191,9 +191,7 @@ export default function Home() {
           style={{ position: 'relative', zIndex: 2, maxWidth: '600px', flex: '1 1 300px' }}
         >
           <h1 style={{ fontSize: 'clamp(2.2rem, 5vw, 4rem)', fontWeight: 'bold', lineHeight: '1.1', color: 'white', marginBottom: '30px' }}>
-            Get İnspired by The İdea, <br />
-            Shape the Future, <br />
-            <span style={{ color: '#d4af37' }}>Redefine with Zimoic.</span>
+            <span style={{ color: '#d4af37' }}>Different perspectives one future.</span>
           </h1>
 
           <div style={{ display: 'flex', gap: '15px', marginBottom: '40px', flexWrap: 'wrap' }}>
@@ -201,8 +199,8 @@ export default function Home() {
               <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} style={{ padding: '12px 30px', backgroundColor: 'transparent', border: '1px solid #d4af37', color: '#d4af37', cursor: 'pointer', fontWeight: 'bold', borderRadius: '4px' }}>DISCOVER</motion.button>
             </Link>
             
-            <Link href="/app" style={{ textDecoration: 'none' }}>
-              <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} style={{ padding: '12px 30px', backgroundColor: '#d4af37', border: '1px solid #d4af37', color: '#0c233c', cursor: 'pointer', fontWeight: 'bold', borderRadius: '4px' }}>APP</motion.button>
+            <Link href="/apply" style={{ textDecoration: 'none' }}>
+              <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} style={{ padding: '12px 30px', backgroundColor: '#d4af37', border: '1px solid #d4af37', color: '#0c233c', cursor: 'pointer', fontWeight: 'bold', borderRadius: '4px' }}>APPLY</motion.button>
             </Link>
           </div>
 
@@ -561,7 +559,7 @@ An intellectual MUN platform centered on critical debate, diplomatic thinking, a
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
               </svg>
-              <span style={{ color: '#ffcc00', fontWeight: '600' }}>ccenkyaman</span>
+              <span style={{ color: '#ffcc00', fontWeight: '600' }}>ccenkyaman(Website development only. The developer is not affiliated with the organization, management, or operation of ZIMOIC'26.)</span>
             </a>
           </div>
         </div>

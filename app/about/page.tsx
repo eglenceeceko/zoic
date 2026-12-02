@@ -168,7 +168,7 @@ export default function Hakkimizda() {
   >
     {/* Başvur - Desktop */}
     {!isMobile && (
-      <Link href="/app" style={{ textDecoration: 'none' }}>
+      <Link href="/apply" style={{ textDecoration: 'none' }}>
         <button
           style={{
             backgroundColor: '#d4af37',
@@ -180,7 +180,7 @@ export default function Hakkimizda() {
             cursor: 'pointer',
           }}
         >
-          App
+          Apply
         </button>
       </Link>
     )}
@@ -301,7 +301,7 @@ export default function Hakkimizda() {
                 onClick={() => setMenuOpen(false)}
               >
                 <Link
-                  href="/app"
+                  href="/apply"
                   style={{
                     textDecoration: 'none',
                   }}
@@ -317,7 +317,7 @@ export default function Hakkimizda() {
                       cursor: 'pointer',
                     }}
                   >
-                    App
+                    Apply
                   </button>
                 </Link>
               </li>

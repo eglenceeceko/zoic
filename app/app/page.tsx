@@ -73,7 +73,7 @@ export default function Basvuru() {
               transition: 'background-color 0.2s, color 0.2s'
             }}
           >
-            App
+            Apply
           </motion.button>
         </Link>
       </motion.nav>
@@ -147,7 +147,7 @@ export default function Basvuru() {
                 transition: 'all 0.2s'
               }}
             >
-              <span>App</span>
+              <span>Apply</span>
               <span>→</span>
             </motion.button>
           </a>
@@ -206,7 +206,7 @@ export default function Basvuru() {
                 transition: 'all 0.2s'
               }}
             >
-              <span>App</span>
+              <span>Apply</span>
               <span>→</span>
             </motion.button>
           </a>

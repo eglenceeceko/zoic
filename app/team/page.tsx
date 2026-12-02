@@ -150,7 +150,7 @@ export default function Ekibimiz() {
         </ul>
 
         {/* Başvur Butonu Link ile sarmalandı */}
-        <Link href="/app" style={{ textDecoration: 'none' }}>
+        <Link href="/apply" style={{ textDecoration: 'none' }}>
           <motion.button 
             whileHover={{ scale: 1.05, backgroundColor: '#d4af37', color: '#0c233c' }}
             whileTap={{ scale: 0.95 }}
@@ -165,7 +165,7 @@ export default function Ekibimiz() {
               transition: 'background-color 0.2s, color 0.2s'
             }}
           >
-            App
+            Apply
           </motion.button>
         </Link>
       </motion.nav>
