@@ -261,51 +261,7 @@ export default function Home() {
           </div>
         </div>
       </motion.section>
-
-      {/* Nedir Bölümü */}
-      <motion.section 
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
-        style={{ padding: '80px 20px', backgroundColor: '#0c233c', color: '#fff', textAlign: 'center' }}
-      >
-        <h3 style={{ fontSize: '0.9rem', letterSpacing: '3px', color: '#d4af37', marginBottom: '15px' }}>İnformation</h3>
-        <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', marginBottom: '40px', fontWeight: 'bold', color: '#fff' }}>
-          What is Model United Nations (MUN)?
-        </h2>
-        <div style={{ maxWidth: '900px', margin: '0 auto', fontSize: '1.1rem', lineHeight: '1.8', color: '#e0e0e0', textAlign: 'justify', padding: '0 15px' }}>
-          <p style={{ marginBottom: '25px' }}>
-Model United Nations (MUN) is an academic simulation where delegates come together around global agenda items to exchange ideas, evaluate diverse perspectives, and draft joint resolutions. Unlike traditional education, MUN empowers participants not merely as passive listeners, but as active diplomats who debate, question, research, and directly shape the outcome.          </p>
-          <p style={{ marginBottom: '25px' }}>
-            Each committee is guided by academic staff, focusing on topics specific to its respective field. Following a preparatory phase, delegates express their views during committee sessions, analyze diverse perspectives, and engage in solution-oriented discussions based on the established agenda. This process fosters the development of various skills, including critical thinking, effective communication, academic research, teamwork, and public speaking.
-          </p>
-          <p style={{ marginBottom: '30px' }}>
-            By embracing this approach, our event aims to provide more than just an opportunity to acquire knowledge; it fosters an environment where participants can express themselves freely, gain new perspectives, and engage in an inspiring academic experience.
-          </p>
-          
-          <div style={{ textAlign: 'center', marginTop: '20px' }}>
-            <Link 
-              href="/about" 
-              style={{ 
-                display: 'inline-block', 
-                padding: '15px 40px', 
-                backgroundColor: 'transparent', 
-                border: '2px solid #d4af37', 
-                color: '#d4af37', 
-                fontSize: '1rem', 
-                fontWeight: 'bold', 
-                textDecoration: 'none', 
-                borderRadius: '5px',
-                transition: 'all 0.3s ease'
-              }}
-            >
-              More İnformation
-            </Link>
-          </div>
-        </div>
-      </motion.section>
-
+      
       {/* Kazanımları Bölümü */}
       <section style={{ padding: '80px 20px', backgroundColor: '#ffffff', color: '#0c233c', textAlign: 'center' }}>
         <h3 style={{ fontSize: '0.9rem', letterSpacing: '3px', color: '#d4af37', marginBottom: '15px' }}>Opportunities and Development</h3>
