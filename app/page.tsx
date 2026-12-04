@@ -1,13 +1,14 @@
 'use client';
 import Link from 'next/link';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function Home() {
   const [timeLeft, setTimeLeft] = useState({ day: 0, hour: 0, minute: 0, second: 0 });
   const [isMounted, setIsMounted] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-
+  const videoRef = useRef(null);
+  
   useEffect(() => {
     setIsMounted(true);
     const hedefTarih = new Date('2027-01-23T08:00:00');
@@ -179,25 +180,28 @@ export default function Home() {
         flexWrap: 'wrap',
         gap: '40px'
       }}>
-<video 
-  autoPlay 
-  loop 
-  muted 
-  playsInline 
-  preload="auto" 
-  style={{ 
-    position: 'absolute', 
-    top: 0, 
-    left: 0, 
-    width: '100%', 
-    height: '100%', 
-    objectFit: 'cover', 
-    zIndex: 0 
-  }}
->
-  <source src="/background.mp4" type="video/mp4" />
-  Tarayıcınız video etiketini desteklemiyor.
-</video>
+{/* Video Arka Plan */}
+        <video 
+          ref={videoRef}
+          autoPlay 
+          loop 
+          muted 
+          playsInline 
+          preload="auto" 
+          style={{ 
+            position: 'absolute', 
+            top: 0, 
+            left: 0, 
+            width: '100%', 
+            height: '100%', 
+            objectFit: 'cover', 
+            zIndex: 0,
+            pointerEvents: 'none'
+          }}
+        >
+          <source src="/background.mp4" type="video/mp4" />
+          Tarayıcınız video etiketini desteklemiyor.
+        </video>
         <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', backgroundColor: 'rgba(12, 35, 60, 0.85)', zIndex: 1 }}></div>
 
         <motion.div 
