@@ -179,9 +179,25 @@ export default function Home() {
         flexWrap: 'wrap',
         gap: '40px'
       }}>
-        <video autoPlay loop muted playsInline preload="auto" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', objectFit: 'cover', zIndex: 0 }}>
-          <source src="/background.mp4" type="video/mp4" />
-        </video>
+<video 
+  autoPlay 
+  loop 
+  muted 
+  playsInline 
+  preload="auto" 
+  style={{ 
+    position: 'absolute', 
+    top: 0, 
+    left: 0, 
+    width: '100%', 
+    height: '100%', 
+    objectFit: 'cover', 
+    zIndex: 0 
+  }}
+>
+  <source src="/background.mp4" type="video/mp4" />
+  Tarayıcınız video etiketini desteklemiyor.
+</video>
         <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', backgroundColor: 'rgba(12, 35, 60, 0.85)', zIndex: 1 }}></div>
 
         <motion.div 
@@ -261,7 +277,7 @@ export default function Home() {
           </div>
         </div>
       </motion.section>
-      
+
       {/* Kazanımları Bölümü */}
       <section style={{ padding: '80px 20px', backgroundColor: '#ffffff', color: '#0c233c', textAlign: 'center' }}>
         <h3 style={{ fontSize: '0.9rem', letterSpacing: '3px', color: '#d4af37', marginBottom: '15px' }}>Opportunities and Development</h3>
