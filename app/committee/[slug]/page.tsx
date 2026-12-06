@@ -158,23 +158,113 @@ export default function KomiteDetaySayfasi() {
         </div>
       </header>
 
-      {/* İçerik ve Konular (Zamanla Eklenecektir Alanı) */}
-      <section style={{ maxWidth: '1100px', margin: '60px auto', padding: '0 20px', minHeight: '200px' }}>
-        <h3 style={{ fontSize: '1rem', color: '#00bfff', letterSpacing: '2px', marginBottom: '10px' }}>Contents</h3>
-        <h2 style={{ fontSize: '2rem', marginBottom: '35px', fontWeight: 'bold' }}>Committee Topics</h2>
+{/* Committee Topics */}
+<section style={{
+  maxWidth: '1100px',
+  margin: '60px auto',
+  padding: '0 20px',
+  minHeight: '200px'
+}}>
+  <h3 style={{
+    fontSize: '1rem',
+    color: '#00bfff',
+    letterSpacing: '2px',
+    marginBottom: '10px'
+  }}>
+    Contents
+  </h3>
 
-        <div style={{ 
-          backgroundColor: 'rgba(18, 48, 80, 0.4)', 
-          border: '1px solid rgba(212, 175, 55, 0.2)', 
-          borderRadius: '12px', 
-          padding: '50px 30px', 
-          textAlign: 'center' 
+  <h2 style={{
+    fontSize: '2rem',
+    marginBottom: '35px',
+    fontWeight: 'bold'
+  }}>
+    Committee Topics
+  </h2>
+
+  {committee.topics.length > 0 ? (
+    committee.topics.map((topic, index) => (
+      <motion.div
+        key={index}
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, delay: index * 0.1 }}
+        style={{
+          backgroundColor: 'rgba(18, 48, 80, 0.4)',
+          border: '1px solid rgba(212, 175, 55, 0.2)',
+          borderLeft: '4px solid #d4af37',
+          borderRadius: '12px',
+          padding: '30px',
+          marginBottom: '20px'
+        }}
+      >
+        <span style={{
+          color: '#00bfff',
+          fontSize: '0.85rem',
+          letterSpacing: '2px',
+          fontWeight: 'bold'
         }}>
-          <p style={{ fontSize: '1.2rem', color: '#d4af37', fontWeight: '500', letterSpacing: '0.5px' }}>
-            The topics have not yet been determined and will be added..
-          </p>
-        </div>
-      </section>
+          AGENDA ITEM {index + 1}
+        </span>
+
+        <h3 style={{
+          color: '#d4af37',
+          fontSize: '1.5rem',
+          marginTop: '15px',
+          marginBottom: '15px',
+          fontWeight: 'bold'
+        }}>
+          {topic.title}
+        </h3>
+
+        <p style={{
+          color: '#b0b0b0',
+          fontSize: '1rem',
+          lineHeight: '1.8'
+        }}>
+          {topic.content}
+        </p>
+
+        {topic.questions && topic.questions.length > 0 && (
+          <div style={{ marginTop: '25px' }}>
+            <h4 style={{
+              color: '#00bfff',
+              marginBottom: '15px'
+            }}>
+              Questions to Consider
+            </h4>
+
+            <ul style={{
+              paddingLeft: '20px',
+              color: '#b0b0b0',
+              lineHeight: '1.8'
+            }}>
+              {topic.questions.map((question, qIndex) => (
+                <li key={qIndex}>{question}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </motion.div>
+    ))
+  ) : (
+    <div style={{
+      backgroundColor: 'rgba(18, 48, 80, 0.4)',
+      border: '1px solid rgba(212, 175, 55, 0.2)',
+      borderRadius: '12px',
+      padding: '50px 30px',
+      textAlign: 'center'
+    }}>
+      <p style={{
+        fontSize: '1.2rem',
+        color: '#d4af37',
+        fontWeight: '500'
+      }}>
+        The agenda items have not been announced yet.
+      </p>
+    </div>
+  )}
+</section>
 
       {/* Komite Rehberi Banner (Google Drive Yönlendirmeli) */}
       <section style={{ maxWidth: '1100px', margin: '60px auto 100px auto', padding: '0 20px' }}>
