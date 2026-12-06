@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 
-export default function Ekibimiz() {
+export default function OurTeam() {
   const [activeTab, setActiveTab] = useState('All');
 
   const categories = [
@@ -57,10 +57,10 @@ export default function Ekibimiz() {
       instagram: 'https://instagram.com/zynepzsy'
     },
     {
-      name: 'Cenk Yaman',
+      name: 'Mustafa Yazıcı',
       role: 'Head of Information Technology',
       category: 'Information Technology',
-      instagram: 'https://instagram.com/ccenkyaman'
+      instagram: 'https://instagram.com/mstfyzc.29'
     },
     {
       name: 'Karima Lepshokova ',
@@ -94,7 +94,7 @@ export default function Ekibimiz() {
     }
   ];
 
-  const filteredMembers = activeTab === 'Tümü' 
+  const filteredMembers = activeTab === 'All' 
     ? teamMembers 
     : teamMembers.filter(member => member.category === activeTab);
 
@@ -139,9 +139,9 @@ export default function Ekibimiz() {
             >
               <Link 
                 href={item.href} 
-                style={{ color: item.name === 'Ekibimiz' ? '#00bfff' : '#fff', textDecoration: 'none', transition: 'color 0.2s' }}
+                style={{ color: item.name === 'Our Team' ? '#00bfff' : '#fff', textDecoration: 'none', transition: 'color 0.2s' }}
                 onMouseEnter={(e) => (e.currentTarget.style.color = '#00bfff')}
-                onMouseLeave={(e) => (e.currentTarget.style.color = item.name === 'Ekibimiz' ? '#00bfff' : '#fff')}
+                onMouseLeave={(e) => (e.currentTarget.style.color = item.name === 'Our Team' ? '#00bfff' : '#fff')}
               >
                 {item.name}
               </Link>
@@ -303,9 +303,9 @@ export default function Ekibimiz() {
                 <li key={link.name}>
                   <Link 
                     href={link.href} 
-                    style={{ color: link.name === 'Ekibimiz' ? '#00bfff' : '#b0b0b0', textDecoration: 'none', fontSize: '0.95rem', transition: 'color 0.2s' }}
+                    style={{ color: link.name === 'Our Team' ? '#00bfff' : '#b0b0b0', textDecoration: 'none', fontSize: '0.95rem', transition: 'color 0.2s' }}
                     onMouseEnter={(e) => (e.currentTarget.style.color = '#00bfff')}
-                    onMouseLeave={(e) => (e.currentTarget.style.color = link.name === 'Ekibimiz' ? '#00bfff' : '#b0b0b0')}
+                    onMouseLeave={(e) => (e.currentTarget.style.color = link.name === 'Our Team' ? '#00bfff' : '#b0b0b0')}
                   >
                     {link.name}
                   </Link>

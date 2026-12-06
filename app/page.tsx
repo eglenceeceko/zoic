@@ -226,9 +226,9 @@ export default function Home() {
 
           <div style={{ display: 'flex', gap: '30px', borderTop: '1px solid rgba(212, 175, 55, 0.3)', paddingTop: '20px', flexWrap: 'wrap' }}>
             {[
-              { value: '10', label: 'Committee' },
-              { value: '250+', label: 'Delegate' },
-              { value: '1.', label: 'Seasion' }
+              { value: '4', label: 'Committee' },
+              { value: '100', label: 'Delegate' },
+              { value: '1.', label: 'Seassion' }
             ].map((item, index) => (
               <div key={index} style={{ textAlign: 'left' }}>
                 <div style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#d4af37' }}>{item.value}</div>

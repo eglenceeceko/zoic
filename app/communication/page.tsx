@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 export default function Iletisim() {
   const contacts = [
-    { name: 'Ayşe Zeren Özçelik', role: 'Co-Secretary General', email: 'xxx', phone: 'xxx', img: '/xxx.jpg' },
+    { name: 'Ayşe Zeren Özçelik', role: 'Co-Secretary General', email: 'zimockmoic26@gmail.com', phone: '0539 366 84 70', img: '/xxx.jpg' },
   ];
 
   return (

@@ -663,7 +663,7 @@ export default function Hakkimizda() {
               color: '#fff',
             }}
           >
-            Event Flow
+            Time Schedule
           </h2>
         </div>
 
