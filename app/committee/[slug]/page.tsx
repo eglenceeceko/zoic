@@ -19,7 +19,13 @@ const committeeData: Record<string, {
     description: 'The WHO committee serves as a collaborative global platform where delegates debate public health policies, address international medical crises, and formulate comprehensive strategies to ensure equitable healthcare access worldwide.',
     driveLink: 'https://drive.google.com/drive/folders/zimock',
     pdfName: 'WHO',
-    topics: [] // Zamanla eklenecek
+topics: [
+  {
+    title: 'Ensuring Access to Healthcare in Palestine' ,
+    content: 'Medical Shortages, Damaged Infrastructure, and Barriers to Essential Services',
+    questions: []
+  }
+]
   },
   'unwomen': {
     name: 'UnWomen',
@@ -27,7 +33,13 @@ const committeeData: Record<string, {
     description: 'The UN Women committee empowers delegates to advocate for gender equality, protect womens rights globally, and formulate actionable policies against systemic discrimination and violence.',
     driveLink: 'https://drive.google.com/drive/folders/zimock',
     pdfName: 'UNWOMEN',
-    topics: []
+topics: [
+  {
+    title: 'Combating Child and Forced Marriage' ,
+    content: 'Protecting Girls Rights and Ending Gender-Based Discrimination',
+    questions: []
+  }
+]
   },
   'unicef': {
     name: 'Unicef',
@@ -35,7 +47,12 @@ const committeeData: Record<string, {
     description: 'The UNICEF committee brings delegates together to protect childrens rights, expand access to quality education and healthcare, and create sustainable solutions for vulnerable youth across the globe.',
     driveLink: 'https://drive.google.com/drive/folders/zomick',
     pdfName: 'UNİCEF',
-    topics: []
+topics: [
+  {
+    title: 'Protecting Children in Armed Conflicts' ,
+    content: 'Preventing Violence, Displacement, and Violations of Childrens Rights',
+    questions: []
+  }]
   },
   'sochum': {
     name: 'Sochum',
@@ -43,7 +60,12 @@ const committeeData: Record<string, {
     description: 'The SOCHUM committee provides a diplomatic forum where delegates address pressing social, humanitarian, and cultural issues, safeguard fundamental human rights, and promote global social justice.',
     driveLink: 'https://drive.google.com/drive/folders/zomick',
     pdfName: 'SOCHUM',
-    topics: []
+topics: [
+  {
+    title: 'Eradicating Global Poverty and Social Inequality' ,
+    content: 'Income Disparity, Inequality of Opportunity, and Sustainable Development',
+    questions: []
+  }]
   }
 };
 
