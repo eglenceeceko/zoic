@@ -121,7 +121,7 @@ export default function Basvuru() {
               </svg>
             </div>
 
-            <h2 style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#fff', marginBottom: '15px' }}>Individual Application</h2>
+            <h2 style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#fff', marginBottom: '15px' }}>Individual Application(650₺)</h2>
             <p style={{ color: '#b0b0b0', fontSize: '1.05rem', lineHeight: '1.6', marginBottom: '35px' }}>
               Delegates who wish to participate in Zimoic on an individual basis may submit an application on their own behalf.
             </p>
@@ -180,7 +180,7 @@ export default function Basvuru() {
               </svg>
             </div>
 
-            <h2 style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#fff', marginBottom: '15px' }}>Delegation Application</h2>
+            <h2 style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#fff', marginBottom: '15px' }}>Delegation Application(600₺)</h2>
             <p style={{ color: '#b0b0b0', fontSize: '1.05rem', lineHeight: '1.6', marginBottom: '35px' }}>
               For delegations wishing to participate as a group, representing their school or institution.
             </p>
@@ -236,7 +236,7 @@ export default function Basvuru() {
               </svg>
             </div>
 
-            <h2 style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#fff', marginBottom: '15px' }}>Chair Board Application</h2>
+            <h2 style={{ fontSize: '1.8rem', fontWeight: 'bold', color: '#fff', marginBottom: '15px' }}>Chair Board Application(500₺)</h2>
             <p style={{ color: '#b0b0b0', fontSize: '1.05rem', lineHeight: '1.6', marginBottom: '35px' }}>
               Applicants who wish to join the Chair Board and contribute to the academic and organizational management of Zimoic.
             </p>
