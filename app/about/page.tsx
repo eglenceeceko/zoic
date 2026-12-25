@@ -97,22 +97,7 @@ export default function Hakkimizda() {
       justifySelf: 'start',
     }}
   >
-    <div
-      style={{
-        width: '42px',
-        height: '42px',
-        border: '2px solid #d4af37',
-        borderRadius: '50%',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        color: '#d4af37',
-        fontWeight: 'bold',
-        fontSize: '0.9rem',
-      }}
-    >
-      N
-    </div>
+    <img src="/logo.png" alt="ZIMOIC" width={42} height={42} style={{ objectFit: 'contain', flexShrink: 0 }} />
 
     <span
       style={{
@@ -951,23 +936,7 @@ export default function Hakkimizda() {
                 marginBottom: '20px',
               }}
             >
-              <div
-                style={{
-                  width: '45px',
-                  height: '45px',
-                  border: '2px solid #d4af37',
-                  borderRadius: '50%',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  marginRight: '15px',
-                  color: '#d4af37',
-                  fontWeight: 'bold',
-                  fontSize: '0.8rem',
-                }}
-              >
-                N
-              </div>
+              <img src="/logo.png" alt="ZIMOIC" width={45} height={45} style={{ objectFit: 'contain', flexShrink: 0, marginRight: '15px' }} />
 
               <h3
                 style={{
