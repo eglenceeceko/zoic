@@ -155,7 +155,7 @@ export default function Home() {
                 </li>
               ))}
               <li style={{ marginTop: '10px' }} onClick={() => setMenuOpen(false)}>
-                <Link href="/basvuru" style={{ textDecoration: 'none' }}>
+                <Link href="/apply" style={{ textDecoration: 'none' }}>
                   <button style={{ backgroundColor: '#d4af37', border: 'none', color: '#0c233c', padding: '10px 30px', fontWeight: 'bold', borderRadius: '4px', cursor: 'pointer' }}>
                     Apply
                   </button>
@@ -205,7 +205,7 @@ export default function Home() {
         <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', backgroundColor: 'rgba(12, 35, 60, 0.85)', zIndex: 1 }}></div>
 
         <motion.div 
-          initial={{ x: -60, opacity: 0 }}
+          className="hero-copy" initial={{ x: -60, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
           style={{ position: 'relative', zIndex: 2, maxWidth: '600px', flex: '1 1 300px' }}
@@ -242,7 +242,7 @@ export default function Home() {
           initial={{ x: 60, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          style={{ position: 'relative', zIndex: 2, padding: '25px', backgroundColor: 'rgba(12, 35, 60, 0.6)', border: '1px solid #d4af37', borderRadius: '15px', width: '100%', maxWidth: '330px', textAlign: 'center', color: '#d4af37', backdropFilter: 'blur(8px)', margin: '0 auto' }}
+          className="countdown" style={{ position: 'relative', zIndex: 2, padding: '25px', backgroundColor: 'rgba(12, 35, 60, 0.6)', border: '1px solid #d4af37', borderRadius: '15px', width: '100%', maxWidth: '330px', textAlign: 'center', color: '#d4af37', backdropFilter: 'blur(8px)', margin: '0 auto' }}
         >
           <h4 style={{ letterSpacing: '2px', marginBottom: '15px', fontSize: '0.75rem', margin: 0 }}>TIME REMAINING UNTIL THE EVENT</h4>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px', marginTop: '15px', alignItems: 'center' }}>
@@ -568,16 +568,16 @@ An intellectual MUN platform centered on critical debate, diplomatic thinking, a
             justify-content: center !important;
           }
 
-          header > div:nth-of-type(1) {
+          header > .hero-copy {
             max-width: 100% !important;
             text-align: center !important;
           }
 
-          header > div:nth-of-type(1) > div {
+          header > .hero-copy > div {
             justify-content: center !important;
           }
 
-          header > div:nth-of-type(2) {
+          header > .countdown {
             max-width: 100% !important;
           }
 
@@ -598,18 +598,18 @@ An intellectual MUN platform centered on critical debate, diplomatic thinking, a
             font-size: clamp(2rem, 10vw, 2.8rem) !important;
           }
 
-          header > div:nth-of-type(1) > div {
+          header > .hero-copy > div {
             justify-content: center !important;
             gap: 10px !important;
           }
 
-          header > div:nth-of-type(1) > div a,
-          header > div:nth-of-type(1) > div button {
+          header > .hero-copy > div a,
+          header > .hero-copy > div button {
             width: 100% !important;
             text-align: center !important;
           }
 
-          header > div:nth-of-type(2) {
+          header > .countdown {
             padding: 20px !important;
             width: 100% !important;
           }
